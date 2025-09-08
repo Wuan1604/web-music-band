@@ -42,6 +42,9 @@
  .colum-half{
     width: 50%;
  }
+ .colum-full{
+    width: 100%;
+ }
  /* main */
  #header {
      height: 46px;
