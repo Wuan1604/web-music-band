@@ -10,6 +10,7 @@
 2:kích thước(with,height)
 3:màu sắc
 4:kiểu dáng */
+/* common */
  
  * {
      margin: 0;
@@ -26,6 +27,22 @@
  #clear{
      clear: both;
  }
+ .row{
+  margin-left: -8px;
+   margin-right: -8px;
+ }
+ .colum{
+    float: left;
+    padding-left: 8px;
+    padding-right: 8px;
+ }
+ .colum-third{
+    width: 33.3333%;
+ }
+ .colum-half{
+    width: 50%;
+ }
+ /* main */
  #header {
      height: 46px;
      background-color: black;
@@ -223,8 +240,7 @@
 
 .Places-list {
     margin-top: 32px ;
-    margin-left: -8px;
-    margin-right: -8px;
+   
 }
 
 .Places-body{
@@ -232,13 +248,7 @@
     background-color: white;
     font-size: 15px;
 }
-.Places-item {
-    float: left;
-    width: 33.3333%;
-    padding:0 8px;
-    background-color: rgb(0, 0, 0);
 
-}
 .Places-img {
    width: 100%;
    display: block;
