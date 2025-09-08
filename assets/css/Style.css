@@ -279,18 +279,22 @@
     position: fixed;
     top: 0; left: 0; right: 0; bottom: 0;
     background: rgba(0,0,0,0.4);
-    display: flex;
     align-items: center;
     justify-content: center;
     z-index: 9999;
+    display: none; /* Mặc định ẩn modal */
 }
-
+.MODAL.open{
+    display: flex; /* Hiển thị modal khi có class open */
+}
 .MODAL-container {
     background: #fff;
     width: 900px;
     border-radius: 2px;
     overflow: hidden;
-    position: relative; /* Thêm dòng này để .MODAL-close định vị tuyệt đối theo container */
+    position: relative;
+    transform: translateY(60px); /* Giá trị cuối cùng của animation */
+    animation: MODAL-fadeIn ease 0.4s;
 }
 
 .MODAL-header {
@@ -371,4 +375,14 @@
     text-decoration: underline;
 }
 
+@keyframes MODAL-fadeIn {
+    from { 
+         opacity: 0;
+         transform: translateY(-140px);
+    }
+    to { 
+         opacity: 1;
+         transform: translateY(60px);
+    }
+}
 

@@ -97,7 +97,7 @@
                          <h3 class="Places-heading">New York</h3>
                          <p class="Places-date">Fri 27 Nov 2016</p>
                          <p class="Places-desc">Praesent tincidunt sed tellus ut rutrum sed vitae justo.</p>
-                         <a href="#" class="Places-buy-btn">Buy Tickets</a>
+                         <button  class="Places-buy-btn js-buy-ticket" >Buy Tickets</button>
                     </div>
                   </div>
                    <div class="Places-item">
@@ -106,7 +106,7 @@
                          <h3 class="Places-heading">Paris</h3>
                          <p class="Places-date">Sat 28 Nov 2016</p>
                          <p class="Places-desc">Praesent tincidunt sed tellus ut rutrum sed vitae justo.</p>
-                         <a href="#" class="Places-buy-btn">Buy Tickets</a>
+                         <button  class="Places-buy-btn js-buy-ticket" >Buy Tickets</button>
                     </div>
                   </div>
                    <div class="Places-item">
@@ -115,7 +115,7 @@
                          <h3 class="Places-heading">San Francisco</h3>
                          <p class="Places-date">Sun 29 Nov 2016</p>
                          <p class="Places-desc">Praesent tincidunt sed tellus ut rutrum sed vitae justo.</p>
-                         <a href="#" class="Places-buy-btn">Buy Tickets</a>
+                         <button  class="Places-buy-btn js-buy-ticket" >Buy Tickets</button>
                             </div>
                         </div>
                         <div class="clear"></div>
@@ -137,9 +137,9 @@
         </div>
 
     </div>
-    <div class="MODAL">
-        <div class="MODAL-container">
-            <div class="MODAL-close">
+    <div class="MODAL js-MODAL">
+        <div class="MODAL-container js-MODAL-container">
+            <div class="MODAL-close js-close-MODAL">
                  <i class="ti-close"></i>
             </div>
             <header class="MODAL-header">
@@ -167,6 +167,32 @@
         </div>
         
     </div>
+    <script>
+        const buyBtns = document.querySelectorAll('.js-buy-ticket');
+        const MODAL = document.querySelector('.js-MODAL');
+        const MODALcontainer = document.querySelector('.js-MODAL-container');
+        const MODALclose = document.querySelector('.js-close-MODAL'); 
+        //   hàm hiển thị Modal mua vé
+        function showBuyTickets(){
+            MODAL.classList.add('open');
+        }
+        //   hàm ẩn Modal mua vé
+        function HideMODAL(){
+            MODAL.classList.remove('open');
+        }
+        //lặp qua thẻ và nghe hành vi click
+        for(const buyBtn of buyBtns){
+            buyBtn.addEventListener('click', showBuyTickets)
+        }
+        //nghe hành vi click vào nút close
+        MODALclose.addEventListener('click', HideMODAL)
+
+        MODAL.addEventListener('click', HideMODAL)
+
+        MODALcontainer.addEventListener('click', function(event){
+            event.stopPropagation()
+        })
+    </script>
 </body>
 
 </html>
