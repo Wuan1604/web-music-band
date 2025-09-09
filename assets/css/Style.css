@@ -470,14 +470,18 @@ textarea.form-control {
 }
 .map-section {
     width: 100%;
-    margin-top: 32px;
+    margin-top: 24px;
+    overflow: hidden;
 }
 
 .map-section img {
-    width: 100%;     /* phủ hết chiều rộng màn hình */
-    height: auto;    /* giữ tỉ lệ ảnh */
-    display: block;  /* loại bỏ khoảng trắng thừa */
+    width: 100%;     
+    height: 80%;   
+    object-fit: cover; 
+    display: block;  
+    
 }
+
 #footer{
     background-color: rgb(255, 255, 255);
     text-align: center;
@@ -507,4 +511,9 @@ textarea.form-control {
 #footer .copyright a {
     color: #888888;
     font-size: 15px;
+}
+#footer .copyright a:hover {
+    color: #bebebe;
+    font-size: 15px;
+    text-decoration: none;
 }
