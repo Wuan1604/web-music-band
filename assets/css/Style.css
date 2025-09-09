@@ -468,4 +468,43 @@ textarea.form-control {
          transform: translateY(60px);
     }
 }
+.map-section {
+    width: 100%;
+    margin-top: 32px;
+}
 
+.map-section img {
+    width: 100%;     /* phủ hết chiều rộng màn hình */
+    height: auto;    /* giữ tỉ lệ ảnh */
+    display: block;  /* loại bỏ khoảng trắng thừa */
+}
+#footer{
+    background-color: rgb(255, 255, 255);
+    text-align: center;
+    margin-top: 100px;
+    margin-bottom: 100px;
+    
+}
+
+#footer .social-icons {
+    font-size: 24px;
+    margin-bottom: 10px;
+    line-height: none;
+    color: #ccc;
+}
+#footer .social-icons a {
+    color: #585656;
+     text-decoration: none;
+}
+#footer .social-icons a:hover {
+    color: #cccccc;
+    text-decoration: none;
+}
+#footer .copyright {
+    color:  #888888;
+    font-size: 15px;
+}
+#footer .copyright a {
+    color: #888888;
+    font-size: 15px;
+}
