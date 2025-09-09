@@ -387,6 +387,76 @@
     color: #0099ff;
     text-decoration: underline;
 }
+/* ===== Contact fixes (minimal override) ===== */
+
+.row::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+#content .content-section .colum {
+  box-sizing: border-box;
+}
+
+
+#content .content-section .colum-half {
+  width: 50%;
+  float: left;
+}
+#content .content-section .colum-full {
+  width: 100%;
+  float: left;
+}
+
+
+.form-control {
+  width: 100%;
+  padding: 10px;
+  margin-top: 8px;
+  margin-bottom: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  border-radius: 2px;
+  box-sizing: border-box;
+  float: none;        
+  display: block;
+}
+
+/* textarea size */
+textarea.form-control {
+  resize: none;
+  height: 120px;
+}
+
+
+.btn-send {
+  background: #000;
+  color: #fff;
+  padding: 10px 24px;
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+  float: right;
+  margin-top: 10px;
+  transition: background 0.25s;
+}
+.btn-send:hover {
+  background: #333;
+  color: #fff;
+}
+
+
+@media (max-width: 720px) {
+  #content .content-section .colum-half {
+    width: 100%;
+    float: none;
+  }
+  .btn-send {
+    float: none;
+    display: inline-block;
+  }
+}
 
 @keyframes MODAL-fadeIn {
     from { 
